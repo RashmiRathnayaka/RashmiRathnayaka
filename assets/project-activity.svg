@@ -12,16 +12,16 @@
         font-size="15">GitHub Profile</text>
       <rect x="220" y="22" width="490" height="18"
         rx="8" fill="#30363D"/>
-      <rect x="220" y="22" width="313.37209302325584"
+      <rect x="220" y="22" width="57.64705882352941"
         height="18" rx="8" fill="#2EA043"/>
       <text x="730" y="37" fill="#E6EDF3"
-        font-size="14">55 commits</text>
+        font-size="14">8 commits</text>
     
       <text x="20" y="98" fill="#E6EDF3"
         font-size="15">Pala Mithura</text>
       <rect x="220" y="80" width="490" height="18"
         rx="8" fill="#30363D"/>
-      <rect x="220" y="80" width="85.46511627906978"
+      <rect x="220" y="80" width="108.08823529411764"
         height="18" rx="8" fill="#2EA043"/>
       <text x="730" y="95" fill="#E6EDF3"
         font-size="14">15 commits</text>
@@ -33,25 +33,25 @@
       <rect x="220" y="138" width="490"
         height="18" rx="8" fill="#2EA043"/>
       <text x="730" y="153" fill="#E6EDF3"
-        font-size="14">86 commits</text>
+        font-size="14">68 commits</text>
     
       <text x="20" y="214" fill="#E6EDF3"
         font-size="15">Finance Tracker</text>
       <rect x="220" y="196" width="490" height="18"
         rx="8" fill="#30363D"/>
-      <rect x="220" y="196" width="45.58139534883721"
+      <rect x="220" y="196" width="28.823529411764707"
         height="18" rx="8" fill="#2EA043"/>
       <text x="730" y="211" fill="#E6EDF3"
-        font-size="14">8 commits</text>
+        font-size="14">4 commits</text>
     
       <text x="20" y="272" fill="#E6EDF3"
         font-size="15">Portfolio Design</text>
       <rect x="220" y="254" width="490" height="18"
         rx="8" fill="#30363D"/>
-      <rect x="220" y="254" width="17.093023255813954"
+      <rect x="220" y="254" width="0"
         height="18" rx="8" fill="#2EA043"/>
       <text x="730" y="269" fill="#E6EDF3"
-        font-size="14">3 commits</text>
+        font-size="14">0 commits</text>
     
       <text x="20" y="330" fill="#E6EDF3"
         font-size="15">Pradeshiya Sabha</text>
