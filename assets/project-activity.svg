@@ -12,7 +12,7 @@
         font-size="15">GitHub Profile</text>
       <rect x="220" y="22" width="490" height="18"
         rx="8" fill="#30363D"/>
-      <rect x="220" y="22" width="57.64705882352941"
+      <rect x="220" y="22" width="61.25"
         height="18" rx="8" fill="#2EA043"/>
       <text x="730" y="37" fill="#E6EDF3"
         font-size="14">8 commits</text>
@@ -21,7 +21,7 @@
         font-size="15">Pala Mithura</text>
       <rect x="220" y="80" width="490" height="18"
         rx="8" fill="#30363D"/>
-      <rect x="220" y="80" width="108.08823529411764"
+      <rect x="220" y="80" width="114.84375"
         height="18" rx="8" fill="#2EA043"/>
       <text x="730" y="95" fill="#E6EDF3"
         font-size="14">15 commits</text>
@@ -33,13 +33,13 @@
       <rect x="220" y="138" width="490"
         height="18" rx="8" fill="#2EA043"/>
       <text x="730" y="153" fill="#E6EDF3"
-        font-size="14">68 commits</text>
+        font-size="14">64 commits</text>
     
       <text x="20" y="214" fill="#E6EDF3"
         font-size="15">Finance Tracker</text>
       <rect x="220" y="196" width="490" height="18"
         rx="8" fill="#30363D"/>
-      <rect x="220" y="196" width="28.823529411764707"
+      <rect x="220" y="196" width="30.625"
         height="18" rx="8" fill="#2EA043"/>
       <text x="730" y="211" fill="#E6EDF3"
         font-size="14">4 commits</text>
