@@ -1,47 +1,29 @@
 
   <svg xmlns="http://www.w3.org/2000/svg"
-    width="850" height="318"
-    viewBox="0 0 850 318">
+    width="850" height="204"
+    viewBox="0 0 850 204">
     <rect width="100%" height="100%" rx="12" fill="#0D1117"/>
     <text x="20" y="30" fill="#58A6FF"
       font-size="18" font-weight="bold">
       Recent Project Activity
     </text>
     
-      <a href="https://github.com/RashmiRathnayaka/employee-saas/commit/013262c7c223c8b46ea34651a2d96a9d0d1fdef0">
+      <a href="https://github.com/RashmiRathnayaka/employee-saas/commit/ae6815bc3ae0824a991a0c7882d245a1cb68d7e1">
         <text x="20" y="65" fill="#58A6FF"
-          font-size="13">2026-11-08</text>
+          font-size="13">2026-12-09</text>
         <text x="130" y="65" fill="#3FB950"
           font-size="14">Employee SaaS</text>
         <text x="130" y="84" fill="#C9D1D9"
-          font-size="12">feat(push): add push_devices, push_messages and notification settings tables; block m</text>
+          font-size="12">feat(push): send push notifications via outbox, Expo sender, receipts and device endp</text>
       </a>
     
-      <a href="https://github.com/RashmiRathnayaka/employee-saas/commit/19c36560e5c0b25f982ae15ad96919f7f4adf3ff">
+      <a href="https://github.com/RashmiRathnayaka/employee-saas/commit/eb6f934f49f81b115e2aa3a3f42942fef61a5e4d">
         <text x="20" y="122" fill="#58A6FF"
-          font-size="13">2026-11-08</text>
+          font-size="13">2026-12-09</text>
         <text x="130" y="122" fill="#3FB950"
           font-size="14">Employee SaaS</text>
         <text x="130" y="141" fill="#C9D1D9"
-          font-size="12">docs: step 2.9a dev build report, README dev build section, 2.8 decisions</text>
-      </a>
-    
-      <a href="https://github.com/RashmiRathnayaka/employee-saas/commit/e1e6eac68a839d41854d0787c328c2376e39556d">
-        <text x="20" y="179" fill="#58A6FF"
-          font-size="13">2026-11-08</text>
-        <text x="130" y="179" fill="#3FB950"
-          font-size="14">Employee SaaS</text>
-        <text x="130" y="198" fill="#C9D1D9"
-          font-size="12">build(mobile): add Expo dev build setup (expo-dev-client, eas.json, EAS project link)</text>
-      </a>
-    
-      <a href="https://github.com/RashmiRathnayaka/employee-saas/commit/c91a27fb0ea221987ab4392d7868f0aad656de43">
-        <text x="20" y="236" fill="#58A6FF"
-          font-size="13">2026-11-08</text>
-        <text x="130" y="236" fill="#3FB950"
-          font-size="14">Employee SaaS</text>
-        <text x="130" y="255" fill="#C9D1D9"
-          font-size="12">fix(leave): limit proof-overdue reminders to the last 30 days</text>
+          font-size="12">feat(shared): add push categories, safe push bodies and push endpoint schemas</text>
       </a>
     
   </svg>
