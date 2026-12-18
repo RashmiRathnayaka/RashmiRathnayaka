@@ -33,6 +33,8 @@
 
 💼 Currently working as a **Software Engineer Intern at Sri Lanka Telecom (SLT)**
 
+🏛️ Contributing to the **[Divisional Council (Pradeshiya Sabha) Digitization Project](https://github.com/PradeshiyaSabhaProject/pradeshiya-sabha-staff)** (Ministry of Digital Economy × SLT) — built the staff **Appointment Management** and **Trade License** modules (React, TypeScript, Vite)
+
 👨‍💻 All of my projects are available at [My Portfolio](https://spiffy-macaron-24053d.netlify.app/)
 
 🏅 A collection of my certifications at [My Achievements](https://github.com/RashmiRathnayaka/My-Certificates)
