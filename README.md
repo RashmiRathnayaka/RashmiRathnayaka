@@ -121,7 +121,15 @@
 <img title="Claude AI" width="40px" src="https://cdn.simpleicons.org/anthropic/D97757" />
 <img title="AI" width="40px" src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png" />
 <img title="Google Gemini" width="40px" src="https://cdn.simpleicons.org/googlegemini/8E75B2" />
+</p>
 
+
+<h2 align="center">📊 GitHub Stats</h2>
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=RashmiRathnayaka&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&rank_icon=default" alt="Rashmi's GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RashmiRathnayaka&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most Used Languages" />
+</p>
 
 <h2 align="center">📊 Daily Contribution Activity</h2>
 
