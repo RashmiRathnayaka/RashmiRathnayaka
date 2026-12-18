@@ -16,7 +16,7 @@
 </p>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,github,mysql" alt="JavaScript, TypeScript, React, Node.js, GitHub, MySQL" />
+  <img src="./assets/skills-animated.svg" alt="JavaScript, TypeScript, React, Node.js, GitHub, MySQL" />
 </p>
 
 <br/>
