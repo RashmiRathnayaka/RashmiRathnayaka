@@ -9,7 +9,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Welcome+to+my+Github+profile;I+am+an+Undergraduate+student;Full+Stack+Developer;UI+%2F+UX+Lover" alt="Typing SVG" />
 </p>
 
-<h3 align="center">A passionate Full-Stack Developer from Sri Lanka</h3>
+<h3 align="center">Full-Stack Developer building web & mobile apps with React, React Native and Node.js</h3>
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=RashmiRathnayaka&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
@@ -29,7 +29,9 @@
   <tr>
     <td width="65%" valign="top">
 
-🌱 I'm currently learning **React.js, Node.js, MongoDB, Tailwind CSS, System Design**
+🔭 Currently building **[Employee Management SaaS](https://github.com/RashmiRathnayaka/employee-saas)** — a multi-tenant HR platform (TypeScript, Prisma, PostgreSQL, React, Expo)
+
+🌱 Currently exploring **TypeScript, System Design, monorepos and cloud deployment (AWS)**
 
 🎓 I'm an Undergraduate at **SLIIT**
 
@@ -39,7 +41,7 @@
 
 🏅 A collection of my certifications at [My Achievements](https://github.com/RashmiRathnayaka/My-Certificates)
 
-💬 Ask me about **React, JavaScript (ES6+), UI Design, MERN Stack**
+💬 Ask me about **React, Node.js, React Native, MERN Stack, TypeScript, UI Design**
 
 📫 How to reach me **[Email Me](mailto:rashmipra02@gmail.com)**
 
