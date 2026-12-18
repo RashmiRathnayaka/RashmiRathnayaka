@@ -12,10 +12,10 @@
         font-size="15">GitHub Profile</text>
       <rect x="220" y="22" width="490" height="18"
         rx="8" fill="#30363D"/>
-      <rect x="220" y="22" width="54.44444444444444"
+      <rect x="220" y="22" width="98"
         height="18" rx="8" fill="#2EA043"/>
       <text x="730" y="37" fill="#E6EDF3"
-        font-size="14">1 commits</text>
+        font-size="14">2 commits</text>
     
       <text x="20" y="98" fill="#E6EDF3"
         font-size="15">Pala Mithura</text>
@@ -33,7 +33,7 @@
       <rect x="220" y="138" width="490"
         height="18" rx="8" fill="#2EA043"/>
       <text x="730" y="153" fill="#E6EDF3"
-        font-size="14">9 commits</text>
+        font-size="14">10 commits</text>
     
       <text x="20" y="214" fill="#E6EDF3"
         font-size="15">Finance Tracker</text>
