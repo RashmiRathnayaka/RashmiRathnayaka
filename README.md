@@ -6,7 +6,7 @@
 <h1 align="center">Hi 👋, I'm Rashmi Rathnayaka</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Welcome+to+my+Github+profile;I+am+an+Undergraduate+student;Full+Stack+Developer;UI+%2F+UX+Lover" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Welcome+to+my+Github+profile;I+am+an+Undergraduate+student;Full+Stack+Developer;UI+%2F+UX+Lover" alt="Typing SVG" />
 </p>
 
 <h3 align="center">Full-Stack Developer building web & mobile apps with React, React Native and Node.js</h3>
@@ -15,13 +15,9 @@
   <img src="https://komarev.com/ghpvc/?username=RashmiRathnayaka&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
-<div>
-  <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="MySQL" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="TypeScript" width="50" height="50" />
-</div>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,github,mysql" alt="JavaScript, TypeScript, React, Node.js, GitHub, MySQL" />
+</p>
 
 <br/>
 
@@ -58,7 +54,7 @@
 </table>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RashmiRathnayaka&theme=tokyonight" alt="Rashmi GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=RashmiRathnayaka&theme=tokyonight" alt="Rashmi GitHub Streak" />
 </div>
 
 <h3 align="center">Connect with me:</h3>
