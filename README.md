@@ -63,7 +63,7 @@
 </p>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=RashmiRathnayaka&theme=tokyonight" alt="Rashmi GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=RashmiRathnayaka&theme=tokyonight&hide_border=true&background=00000000" alt="Rashmi GitHub Streak" />
 </div>
 
 <h3 align="center">Connect with me:</h3>
