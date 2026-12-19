@@ -129,3 +129,13 @@
 <img title="AI" width="40px" src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png" />
 <img title="Google Gemini" width="40px" src="https://cdn.simpleicons.org/googlegemini/8E75B2" />
 </p>
+
+<h2 align="center">📈 Last 90 Days of Activity</h2>
+
+<p align="center">
+  <a href="https://rashmirathnayaka.github.io/RashmiRathnayaka/">
+    <img src="https://raw.githubusercontent.com/RashmiRathnayaka/RashmiRathnayaka/activity-90d/activity-90d.svg" width="100%" alt="Commits per day over the last 90 days, coloured by repository" />
+  </a>
+</p>
+
+<p align="center"><sub>👆 Click the chart to see which repositories and commits I worked on each day</sub></p>
