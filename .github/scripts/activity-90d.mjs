@@ -19,7 +19,9 @@ const SENSITIVE = /pradeshiya|sabha|homagama/i;
 // Friendlier display names (repo stays linked).
 const DISPLAY = { [`${USER}/${USER}`]: 'Profile README' };
 // Repos to always check, in case the contributions API misses them.
-const EXTRA_REPOS = ['PradeshiyaSabhaProject/pradeshiya-sabha-staff', 'Dini-s/All-in-one-Personal-Assistance-App'];
+const EXTRA_REPOS = ['PradeshiyaSabhaProject/pradeshiya-sabha-staff', 'Dini-s/All-in-one-Personal-Assistance-App', `${USER}/employee-saas`];
+// Private repos: counted (needs PRIVATE_REPOS_TOKEN), but linked to their public showcase instead.
+const LINKS = { [`${USER}/employee-saas`]: `https://github.com/${USER}/employee-saas-showcase` };
 
 const PALETTE = ['#39d353', '#58a6ff', '#d2a8ff', '#ffa657', '#ff7b72', '#79c0ff'];
 const OTHER_COLOR = '#6e7681';
@@ -101,7 +103,7 @@ function shape(raw) {
     return {
       full,
       name: alias || DISPLAY[full] || full.split('/')[1],
-      url: alias ? null : `https://github.com/${full}`,
+      url: alias ? null : (LINKS[full] || `https://github.com/${full}`),
       commits: commits
         .map((c) => ({ day: dayKey(new Date(c.date)), message: alias || SENSITIVE.test(c.message) ? 'Internal project commit' : c.message.slice(0, 100) }))
         .filter((c) => daySet.has(c.day)),
@@ -260,7 +262,7 @@ h1{font-size:22px;margin:0}.sub{color:#8b949e;margin:4px 0 18px}
 <div class="tip" id="tip" role="tooltip"></div>
 </div>
 <ul class="legend">${legend}</ul>
-<div class="foot"><span>Commits to default branches of public repositories, by day (Sri Lanka time). Updated ${esc(new Date(data.generatedAt).toLocaleString('en-GB', { timeZone: TZ, dateStyle: 'medium', timeStyle: 'short' }))}.</span><a href="https://github.com/${esc(data.user)}">← Back to GitHub profile</a></div>
+<div class="foot"><span>Commits to default branches, by day (Sri Lanka time). Updated ${esc(new Date(data.generatedAt).toLocaleString('en-GB', { timeZone: TZ, dateStyle: 'medium', timeStyle: 'short' }))}.</span><a href="https://github.com/${esc(data.user)}">← Back to GitHub profile</a></div>
 </div></main>
 <script>
 const DATA=${payload};

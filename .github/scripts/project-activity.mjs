@@ -16,7 +16,9 @@ const repositories = [
   {
     owner: "RashmiRathnayaka",
     repo: "employee-saas",
-    name: "Employee SaaS"
+    name: "Employee SaaS",
+    // Private repo: commits are counted, but links go to the public showcase.
+    link: "https://github.com/RashmiRathnayaka/employee-saas-showcase"
   },
   {
     owner: "RashmiRathnayaka",
@@ -79,7 +81,7 @@ async function getCommits(project) {
     repo: project.repo,
     message: item.commit.message.split("\n")[0],
     date: item.commit.author?.date || item.commit.committer?.date,
-    url: item.html_url
+    url: project.link || item.html_url
   })).filter(item => item.date);
 }
 
