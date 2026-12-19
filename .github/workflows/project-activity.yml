@@ -28,7 +28,8 @@ jobs:
       - name: Generate Project Activity
         run: node .github/scripts/project-activity.mjs
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # PRIVATE_REPOS_TOKEN lets the chart count commits in private repos (employee-saas).
+          GH_TOKEN: ${{ secrets.PRIVATE_REPOS_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Save generated graphs
         run: |

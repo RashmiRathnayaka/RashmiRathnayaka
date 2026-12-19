@@ -25,7 +25,8 @@ jobs:
       - name: Build chart
         run: node .github/scripts/activity-90d.mjs
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # PRIVATE_REPOS_TOKEN lets the chart count commits in private repos (employee-saas).
+          GH_TOKEN: ${{ secrets.PRIVATE_REPOS_TOKEN || secrets.GITHUB_TOKEN }}
           ACTIVITY_OUT: activity-90d-dist
 
       - name: Publish to activity-90d branch
