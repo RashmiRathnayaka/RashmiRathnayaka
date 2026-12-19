@@ -243,7 +243,7 @@ h1{font-size:22px;margin:0}.sub{color:#8b949e;margin:4px 0 18px}
 .stats b{display:block;font-size:20px;color:#39d353}.stats span{font-size:12px;color:#8b949e}
 .chart{position:relative;overflow-x:auto}svg{display:block;width:100%;min-width:640px;height:auto}
 .axis{font-size:10px;fill:#8b949e}.hit{cursor:pointer}.bar{pointer-events:none;transition:opacity .15s}svg.hover .bar{opacity:.35}svg.hover .bar.on{opacity:1}
-.tip{position:fixed;z-index:2;pointer-events:none;width:320px;max-width:calc(100vw - 32px);background:#161b22;border:1px solid #30363d;border-radius:10px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.5);opacity:0;transition:opacity .1s}
+.tip{position:fixed;z-index:2;pointer-events:none;width:320px;max-width:calc(100vw - 32px);background:#161b22;border:1px solid #30363d;border-radius:10px;padding:12px 14px;box-shadow:0 12px 32px rgba(0,0,0,.5);max-height:calc(100vh - 16px);overflow-y:auto;opacity:0;transition:opacity .1s}
 .tip.show{opacity:1}.tip.pinned{pointer-events:auto}.tip h3{margin:0 0 2px;font-size:14px}.tip .n{color:#8b949e;font-size:12px;margin-bottom:8px}
 .tip .repo{margin-top:8px}.tip .repo strong{display:flex;align-items:center;gap:6px;font-size:13px}.tip .repo i{width:9px;height:9px;border-radius:2px;display:inline-block}
 .tip ul{margin:4px 0 0 15px;padding:0;color:#c9d1d9;font-size:12px}.tip li{margin:2px 0}.tip .more{color:#8b949e;list-style:none;margin-left:-15px}
@@ -274,8 +274,8 @@ function html(d){
   for(const it of d.items){
     const name=it.url?'<a href="'+esc(it.url)+'" target="_blank" rel="noopener">'+esc(it.repo)+'</a>':esc(it.repo);
     h+='<div class="repo"><strong><i style="background:'+it.color+'"></i>'+name+' · '+it.messages.length+'</strong><ul>';
-    it.messages.slice(0,5).forEach(m=>h+='<li>'+esc(m)+'</li>');
-    if(it.messages.length>5)h+='<li class="more">+ '+(it.messages.length-5)+' more</li>';
+    it.messages.slice(0,3).forEach(m=>h+='<li>'+esc(m)+'</li>');
+    if(it.messages.length>3)h+='<li class="more">+ '+(it.messages.length-3)+' more</li>';
     h+='</ul></div>';
   }
   return h;
