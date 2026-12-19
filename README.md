@@ -31,7 +31,7 @@
 
 🎓 I'm an Undergraduate at **SLIIT**
 
-💼 Currently working as a **Software Engineer Intern at Sri Lanka Telecom (SLT)**
+💼 Software Engineer Intern at **Sri Lanka Telecom (SLT)**, Jun – Dec 2026
 
 🏛️ Contributing to a **Public Service Management System (MVP)** at SLT — built the staff **Appointment Management** and **Trade License** modules (React, TypeScript, Vite)
 
