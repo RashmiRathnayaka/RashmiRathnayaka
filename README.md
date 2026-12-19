@@ -25,7 +25,7 @@
   <tr>
     <td width="65%" valign="top">
 
-🔭 Currently building **[Employee Management SaaS](https://github.com/RashmiRathnayaka/employee-saas)** — a multi-tenant HR platform (TypeScript, Prisma, PostgreSQL, React, Expo)
+🔭 Currently building **[Employee Management SaaS](https://github.com/RashmiRathnayaka/employee-saas-showcase)** — a multi-tenant HR platform (TypeScript, Prisma, PostgreSQL, React, Expo)
 
 🌱 Currently exploring **TypeScript, System Design, monorepos and cloud deployment (AWS)**
 
